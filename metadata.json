@@ -1,0 +1,5 @@
+{
+  "name": "Egg Layer Farm Management System lang",
+  "description": "A comprehensive management system for Indian farmers to track daily egg production, flock health, feed, and mortality. It provides a dashboard with key metrics and detailed logs for efficient farm operations.",
+  "requestFramePermissions": []
+}
